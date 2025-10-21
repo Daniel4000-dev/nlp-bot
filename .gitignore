@@ -1,0 +1,44 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*.test
+
+# Output of the go build command
+*.out
+main
+nlp-bot
+
+# Build directories
+bin/
+build/
+dist/
+
+# Dependency directories (when using modules)
+vendor/
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.DS_Store
+
+# Environment files
+
+# IDE & editor files
+.idea/
+*.iml
+
+# OS generated files
+Thumbs.db
+.DS_Store
+config.bat
+node_modules
